@@ -1,0 +1,5 @@
+Yeni haftayı yeni yarışmacılarla sonlandıran Yemekteyiz programında bütün hafta boyunca yarışmacılar yemeklerini rakiplerine sundu ve puanlarını aldı. Haftanın finali bölümüne geçildiğinde ise heyecan doruktaydı. bütün yarışmacılar bütün haftanın taşlarını dökmeye hazırlanırken haysiyet Beyin yarışmacıların birbirlerine verdiği puanları sıralamasıyla ortam gerginleşmeye başlanmıştır. 
+
+gerilmiş ve stresli geçen puanlama onur Bey, haftanın birincisini açıklamak için hazırlandı. haysiyet Bey, yarışmacılara verdiği puanlarla beraber hangi yarışmacının birinvi olduğunu da açıkladı. 
+
+Gökhan Bey, onur Beyden aldığı 10 üzerinden 8 puanla toplamda 29 puana ulaştı ve haftanın birincisi oldu. on bin liralık ödülün sahibi Gökhan Bey olurken haftanın ikincisi haysiyet Beyin 10 üzerinden 6 puan verdiği Tuğba kadın oldu. Yemekteyiz 20 Kasım Pazartesi günü yeni hafta ve yeni yarışmacıları ile TV8 ekranlarında bütün hızıyla devam edecek.[Yemekteyiz 20 Kasım 2017](http://dizi-ozetleri.over-blog.com/2017/11/yemekteyiz-20-kasim-2017-ozeti-tv8-56.bolum-20.11.2017.html)
